@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/jarvis_bg_gradient">
+
+    <com.cascade.dancestudio.ui.animated.AnimatedBackgroundView
+        android:id="@+id/animatedBackground"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clickable="false"
+        android:focusable="false" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+        <!-- Header -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/notification_settings"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/background"
+            android:layout_marginBottom="24dp" />
+
+        <!-- Push Notifications -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchPushNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/push_notifications"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Email Notifications -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchEmailNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/email_notifications"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Class Reminders -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchClassReminders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/class_reminders"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Event Notifications -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchEventNotifications"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/event_notifications"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Payment Reminders -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchPaymentReminders"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/payment_reminders"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Sound Settings -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/sound_settings"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/background"
+            android:layout_marginTop="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Notification Sound -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchNotificationSound"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/notification_sound"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Vibration -->
+        <com.google.android.material.switchmaterial.SwitchMaterial
+            android:id="@+id/switchVibration"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/vibration"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+    </LinearLayout>
+
+</ScrollView>
+
+</FrameLayout>

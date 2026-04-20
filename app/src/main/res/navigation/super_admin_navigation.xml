@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/super_admin_navigation"
+    app:startDestination="@id/navigation_super_admin_dashboard">
+
+    <!-- Super Admin Dashboard -->
+    <fragment
+        android:id="@+id/navigation_super_admin_dashboard"
+        android:name="com.cascade.dancestudio.ui.admin.AdminDashboardFragment"
+        android:label="Super Admin Dashboard"
+        tools:layout="@layout/fragment_super_admin_dashboard">
+
+        <!-- Actions to all sections -->
+        <action
+            android:id="@+id/action_super_admin_to_users"
+            app:destination="@id/navigation_users" />
+        <action
+            android:id="@+id/action_super_admin_to_schedule"
+            app:destination="@id/navigation_schedule" />
+        <action
+            android:id="@+id/action_super_admin_to_chat"
+            app:destination="@id/navigation_chat" />
+        <action
+            android:id="@+id/action_super_admin_to_profile"
+            app:destination="@id/navigation_profile" />
+        <action
+            android:id="@+id/action_super_admin_to_analytics"
+            app:destination="@id/navigation_analytics" />
+        <action
+            android:id="@+id/action_super_admin_to_settings"
+            app:destination="@id/fragment_settings_main" />
+        <action
+            android:id="@+id/action_super_admin_to_children_dashboard"
+            app:destination="@id/navigation_children_dashboard" />
+        <action
+            android:id="@+id/action_super_admin_to_parents_dashboard"
+            app:destination="@id/navigation_parents_dashboard" />
+        <action
+            android:id="@+id/action_super_admin_to_teachers_dashboard"
+            app:destination="@id/navigation_teachers_dashboard" />
+        <action
+            android:id="@+id/action_super_admin_to_gallery"
+            app:destination="@id/navigation_gallery" />
+        <action
+            android:id="@+id/action_super_admin_to_games"
+            app:destination="@id/navigation_games" />
+        <action
+            android:id="@+id/action_super_admin_to_skills"
+            app:destination="@id/navigation_skills" />
+        <action
+            android:id="@+id/action_super_admin_to_attendance"
+            app:destination="@id/navigation_attendance" />
+    </fragment>
+
+    <!-- Common Sections -->
+    <fragment
+        android:id="@+id/navigation_users"
+        android:name="com.cascade.dancestudio.ui.admin.UsersFragment"
+        android:label="Users"
+        tools:layout="@layout/fragment_users" />
+
+    <fragment
+        android:id="@+id/navigation_analytics"
+        android:name="com.cascade.dancestudio.ui.admin.AnalyticsFragment"
+        android:label="Analytics"
+        tools:layout="@layout/fragment_analytics" />
+
+    <include app:graph="@navigation/settings_navigation" />
+
+    <!-- Child Sections -->
+    <fragment
+        android:id="@+id/navigation_children_dashboard"
+        android:name="com.cascade.dancestudio.ui.children.ChildrenDashboardFragment"
+        android:label="Children Dashboard"
+        tools:layout="@layout/fragment_children_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_games"
+        android:name="com.cascade.dancestudio.ui.children.GamesFragment"
+        android:label="Games"
+        tools:layout="@layout/fragment_games" />
+
+    <fragment
+        android:id="@+id/navigation_skills"
+        android:name="com.cascade.dancestudio.ui.children.SkillsTreeFragment"
+        android:label="Skills Tree"
+        tools:layout="@layout/fragment_skills_tree" />
+
+    <!-- Teacher Sections -->
+    <fragment
+        android:id="@+id/navigation_teachers_dashboard"
+        android:name="com.cascade.dancestudio.ui.teachers.TeachersDashboardFragment"
+        android:label="Teachers Dashboard"
+        tools:layout="@layout/fragment_teachers_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_attendance"
+        android:name="com.cascade.dancestudio.ui.teachers.AttendanceFragment"
+        android:label="Attendance"
+        tools:layout="@layout/fragment_attendance" />
+
+    <!-- Parent Sections -->
+    <fragment
+        android:id="@+id/navigation_parents_dashboard"
+        android:name="com.cascade.dancestudio.ui.parents.ParentsDashboardFragment"
+        android:label="Parents Dashboard"
+        tools:layout="@layout/fragment_parents_dashboard" />
+
+    <!-- Common Sections -->
+    <fragment
+        android:id="@+id/navigation_schedule"
+        android:name="com.cascade.dancestudio.ui.calendar.CalendarFragment"
+        android:label="Schedule"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.cascade.dancestudio.ui.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/navigation_gallery"
+        android:name="com.cascade.dancestudio.ui.common.GalleryFragment"
+        android:label="Gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.cascade.dancestudio.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>

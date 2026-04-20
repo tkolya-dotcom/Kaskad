@@ -5,14 +5,12 @@ import androidx.navigation.NavController;
 import androidx.navigation.fragment.NavHostFragment;
 import com.cascade.dancestudio.R;
 import com.cascade.dancestudio.data.local.PreferencesManager;
-import dagger.hilt.android.AndroidEntryPoint;
+
 import dagger.hilt.android.qualifiers.ApplicationContext;
 import javax.inject.Inject;
 import javax.inject.Singleton;
 
-/**
- * Navigation manager for handling app navigation based on user roles
- */
+
 @Singleton
 public class NavigationManager {
     
@@ -28,11 +26,11 @@ public class NavigationManager {
     public void setupNavigation(NavHostFragment navHostFragment) {
         NavController navController = navHostFragment.getNavController();
         
-        // Get user role and login status
+        
         String userRole = preferencesManager.getUserRole();
         boolean isLoggedIn = preferencesManager.isLoggedIn();
         
-        // Set up navigation graph based on user role
+        
         if (!isLoggedIn) {
             navController.setGraph(R.navigation.auth_navigation);
         } else if ("child".equals(userRole)) {
@@ -72,3 +70,4 @@ public class NavigationManager {
         navController.setGraph(R.navigation.auth_navigation);
     }
 }
+

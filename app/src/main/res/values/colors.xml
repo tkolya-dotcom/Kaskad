@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#6200EE</color>
+    <color name="primary_variant">#3700B3</color>
+    <color name="secondary">#03DAC6</color>
+
+    <!-- Background Colors -->
+    <color name="background_dark">#F60000</color>
+    <color name="background_surface">#1E1E1E</color>
+    <color name="surface">#2D2D2D</color>
+    <color name="surface_elevated">#383838</color>
+    <color name="background_primary">#121212</color>
+    <color name="background_secondary">#1E1E1E</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_disabled">#666666</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_primary">#FF0055</color>
+    <color name="accent_secondary">#00F0FF</color>
+    <color name="accent_tertiary">#7C4DFF</color>
+
+    <!-- Game Theme Colors -->
+    <color name="game_rhythm_bg">#1A0A2E</color>
+    <color name="game_memory_bg">#0A2E1A</color>
+    <color name="game_pose_bg">#1A1A2E</color>
+    <color name="game_quiz_bg">#2E1A0A</color>
+    <color name="game_choreographer_bg">#2E0A2E</color>
+    <color name="game_dj_bg">#0A2E2E</color>
+    <color name="game_rhythm">@color/game_rhythm_bg</color>
+    <color name="game_memory">@color/game_memory_bg</color>
+    <color name="game_pose">@color/game_pose_bg</color>
+    <color name="game_style">@color/game_quiz_bg</color>
+    <color name="game_quiz">@color/game_quiz_bg</color>
+    <color name="game_choreographer">@color/game_choreographer_bg</color>
+    <color name="game_dj">@color/game_dj_bg</color>
+
+    <!-- Lane Colors -->
+    <color name="lane_background">#3D3D3D</color>
+    <color name="lane_active">#4D4D4D</color>
+    <color name="hit_line">#FF0055</color>
+
+    <!-- Rating Colors -->
+    <color name="gold">#FFD700</color>
+    <color name="silver">#C0C0C0</color>
+    <color name="bronze">#CD7F32</color>
+
+    <!-- Status Colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FFC107</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Option Colors -->
+    <color name="option_normal">#3D3D3D</color>
+    <color name="option_correct">#4CAF50</color>
+    <color name="option_incorrect">#F44336</color>
+
+    <!-- Move Button Colors -->
+    <color name="move_clap">#FF5722</color>
+    <color name="move_spin">#9C27B0</color>
+    <color name="move_jump">#2196F3</color>
+    <color name="move_bend">#4CAF50</color>
+
+    <!-- UI Elements -->
+    <color name="tab_active">#FFFFFF</color>
+    <color name="tab_inactive">#666666</color>
+    <color name="highlight_current_user">#2A4CAF50</color>
+    <color name="dialog_background">#2D2D2D</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Attendance Colors -->
+    <color name="attendance_present">#4CAF50</color>
+    <color name="attendance_absent">#F44336</color>
+    <color name="attendance_late">#FF9800</color>
+
+    <!-- Cascade Theme Colors -->
+    <color name="cascade_primary">#6200EE</color>
+    <color name="cascade_accent">#03DAC6</color>
+
+    <!-- UI Colors -->
+    <color name="background">#121212</color>
+    <color name="shadow">#80000000</color>
+    <color name="badge_special">#FFD700</color>
+    <color name="bright_navigation_icons">#FFFFFF</color>
+    <color name="ripple_effect">#80FFFFFF</color>
+    <color name="text_on_primary">#FFFFFF</color>
+
+    <!-- Material Design Colors -->
+    <color name="colorPrimary">#6200EE</color>
+    <color name="colorSecondary">#03DAC6</color>
+
+    <!-- Additional Colors -->
+    <color name="link_blue">#2196F3</color>
+    <color name="white_alpha_70">#B3FFFFFF</color>
+    <color name="white_alpha_50">#80FFFFFF</color>
+    <color name="cascade_accent_dark">#00BFA5</color>
+    <color name="colorAccent">#03DAC6</color>
+    <color name="logout_red">#F44336</color>
+</resources>

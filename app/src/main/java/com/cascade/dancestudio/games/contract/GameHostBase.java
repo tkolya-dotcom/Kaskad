@@ -2,15 +2,16 @@ package com.cascade.dancestudio.games.contract;
 
 import android.content.Context;
 import android.widget.Toast;
+
 import androidx.fragment.app.FragmentManager;
+
 import com.cascade.dancestudio.data.model.UserProfile;
-import com.cascade.dancestudio.games.data.models.GameResult;
-import com.cascade.dancestudio.games.data.models.LeaderboardCategory;
-import com.cascade.dancestudio.games.data.models.Player;
+
+import java.util.Collections;
 import java.util.List;
 
 /**
- * Базовая реализация IGameHost с общими методами
+ * Minimal shared implementation for game-host screens inside the main app.
  */
 public abstract class GameHostBase implements IGameHost {
 
@@ -23,34 +24,26 @@ public abstract class GameHostBase implements IGameHost {
     }
 
     @Override
-    public Player getCurrentPlayer() {
-        // В реальном приложении здесь будет получение данных из ViewModel или репозитория
-        // Пока возвращаем гостевого игрока
-        return Player.guest();
+    public UserProfile getCurrentUserProfile() {
+        return new UserProfile("guest", "Guest", null, 1, 0);
     }
 
     @Override
-    public List<Player> getFriends() {
-        // В реальном приложении здесь будет получение списка друзей
-        // Пока возвращаем пустой список
-        return java.util.Collections.emptyList();
+    public List<UserProfile> getFriends() {
+        return Collections.emptyList();
     }
 
     @Override
     public void onGameFinished(String gameType, int score, boolean isNewHighScore) {
-        // Сохраняем результат игры
-        // В реальном приложении здесь будет вызов репозитория для сохранения
         showNotification("Игра завершена! Очки: " + score);
     }
 
     @Override
     public void navigateBack() {
-        // Закрываем фрагмент игр
         fragmentManager.popBackStack();
     }
 
-    @Override
-    public void showNotification(String message) {
+    protected void showNotification(String message) {
         Toast.makeText(context, message, Toast.LENGTH_SHORT).show();
     }
 }

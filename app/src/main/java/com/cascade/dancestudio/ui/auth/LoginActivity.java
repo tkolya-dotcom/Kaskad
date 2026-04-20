@@ -6,16 +6,13 @@ import android.os.Bundle;
 import android.text.TextUtils;
 import android.view.View;
 import android.widget.Toast;
-import androidx.activity.viewModels;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.lifecycle.lifecycleScope;
 import com.cascade.dancestudio.R;
 import com.cascade.dancestudio.databinding.ActivityLoginBinding;
 import com.cascade.dancestudio.ui.MainActivity;
 import com.cascade.dancestudio.ui.viewmodel.AuthViewModel;
 import com.cascade.dancestudio.utils.LocaleManager;
 import dagger.hilt.android.AndroidEntryPoint;
-import kotlinx.coroutines.launch;
 
 /**
  * Login activity for user authentication

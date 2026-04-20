@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_navigation"
+    app:startDestination="@id/navigation_admin_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_admin_dashboard"
+        android:name="com.cascade.dancestudio.ui.admin.AdminDashboardFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_dashboard">
+
+        <action
+            android:id="@+id/action_admin_to_users"
+            app:destination="@id/navigation_users" />
+
+        <action
+            android:id="@+id/action_admin_to_schedule"
+            app:destination="@id/navigation_schedule" />
+
+        <action
+            android:id="@+id/action_admin_to_chat"
+            app:destination="@id/navigation_chat" />
+
+        <action
+            android:id="@+id/action_admin_to_profile"
+            app:destination="@id/navigation_profile" />
+
+        <action
+            android:id="@+id/action_admin_to_analytics"
+            app:destination="@id/navigation_analytics" />
+
+        <action
+            android:id="@+id/action_admin_to_settings"
+            app:destination="@id/fragment_settings_main" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_users"
+        android:name="com.cascade.dancestudio.ui.admin.UsersFragment"
+        android:label="Users"
+        tools:layout="@layout/fragment_users" >
+        <action
+            android:id="@+id/action_navigation_users_to_navigation_chat"
+            app:destination="@id/navigation_chat" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_schedule"
+        android:name="com.cascade.dancestudio.ui.calendar.CalendarFragment"
+        android:label="Schedule"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_chat"
+        android:name="com.cascade.dancestudio.ui.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.cascade.dancestudio.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_analytics"
+        android:name="com.cascade.dancestudio.ui.admin.AnalyticsFragment"
+        android:label="Analytics"
+        tools:layout="@layout/fragment_analytics" />
+
+    <include app:graph="@navigation/settings_navigation" />
+
+</navigation>

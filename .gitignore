@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+.minimax/
+.qoder/
+.vscode/
+build/
+*/build/
+local.properties
+app/keystore/
+*.iml
+*.log
+*.apk
+*.aab
+captures/
+

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+
+    <include domain="database" path="cascade_database" />
+    <include domain="sharedpref" path="cascade_preferences.xml" />
+</full-backup-content>
+
+

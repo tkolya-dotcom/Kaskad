@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+          xmlns:tools="http://schemas.android.com/tools">
+
+    <data>
+        <import type="android.view.View" />
+        <import type="android.view.Gravity" />
+        <variable
+            name="chatMessage"
+            type="com.cascade.dancestudio.data.remote.dto.ChatMessage" />
+        <variable
+            name="currentUserId"
+            type="String" />
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="8dp">
+
+        <LinearLayout
+            android:id="@+id/messageLayout"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="@{chatMessage.senderId.equals(currentUserId) ? 5 : 3}"
+            tools:layout_gravity="start"
+            android:background="@{chatMessage.senderId.equals(currentUserId) ? @drawable/message_bubble_sent : @drawable/message_bubble_received}"
+            android:padding="12dp"
+            android:layout_marginEnd="64dp">
+
+            <TextView
+                android:id="@+id/tvMessage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{chatMessage.message}"
+                android:textColor="@android:color/black"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvTime"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{String.valueOf(chatMessage.timestamp)}"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="12sp"
+                android:layout_marginTop="4dp" />
+
+            <TextView
+                android:id="@+id/tvSenderName"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@{chatMessage.senderName}"
+                android:textColor="@android:color/darker_gray"
+                android:textSize="10sp"
+                android:layout_marginTop="2dp"
+                android:visibility="@{chatMessage.senderId.equals(currentUserId) ? View.GONE : View.VISIBLE}"
+            tools:visibility="visible" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+</layout>

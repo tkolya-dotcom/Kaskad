@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/parent_navigation"
+    app:startDestination="@id/navigation_parents_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_parents_dashboard"
+        android:name="com.cascade.dancestudio.ui.parents.ParentsDashboardFragment"
+        android:label="Parents Dashboard"
+        tools:layout="@layout/fragment_parents_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_children"
+        android:name="com.cascade.dancestudio.ui.parents.ChildrenFragment"
+        android:label="Children"
+        tools:layout="@layout/fragment_children" />
+
+    <fragment
+        android:id="@+id/navigation_parent_schedule"
+        android:name="com.cascade.dancestudio.ui.calendar.CalendarFragment"
+        android:label="Schedule"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_parent_gallery"
+        android:name="com.cascade.dancestudio.ui.common.GalleryFragment"
+        android:label="Gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/navigation_parent_chat"
+        android:name="com.cascade.dancestudio.ui.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/navigation_parent_profile"
+        android:name="com.cascade.dancestudio.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_parent_settings"
+        android:name="com.cascade.dancestudio.ui.settings.SettingsMainFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <!-- Navigation Actions -->
+    <action
+        android:id="@+id/action_parents_dashboard_to_children"
+        app:destination="@id/navigation_children" />
+
+    <action
+        android:id="@+id/action_parents_dashboard_to_schedule"
+        app:destination="@id/navigation_parent_schedule" />
+
+    <action
+        android:id="@+id/action_parents_dashboard_to_gallery"
+        app:destination="@id/navigation_parent_gallery" />
+
+    <action
+        android:id="@+id/action_parents_dashboard_to_chat"
+        app:destination="@id/navigation_parent_chat" />
+
+    <action
+        android:id="@+id/action_parents_dashboard_to_profile"
+        app:destination="@id/navigation_parent_profile" />
+
+    <action
+        android:id="@+id/action_parents_dashboard_to_settings"
+        app:destination="@id/navigation_parent_settings" />
+
+</navigation>

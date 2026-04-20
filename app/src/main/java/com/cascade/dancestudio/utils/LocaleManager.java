@@ -4,9 +4,14 @@ import android.content.Context;
 import android.content.SharedPreferences;
 import android.content.res.Configuration;
 import android.os.Build;
+
+import dagger.hilt.android.qualifiers.ApplicationContext;
+
 import java.util.HashMap;
 import java.util.Locale;
 import java.util.Map;
+
+import javax.inject.Inject;
 
 /**
  * Utility class for managing app language/locale settings
@@ -30,7 +35,8 @@ public class LocaleManager {
         SUPPORTED_LANGUAGES.put(LANGUAGE_RUSSIAN, "Русский");
     }
     
-    public LocaleManager(Context context) {
+    @Inject
+    public LocaleManager(@ApplicationContext Context context) {
         this.context = context;
         this.preferences = context.getSharedPreferences(PREF_NAME, Context.MODE_PRIVATE);
     }
@@ -114,5 +120,16 @@ public class LocaleManager {
             savedLanguage : getSystemLanguageOrDefault();
         
         return applyLanguage(languageToUse);
+    }
+
+    public void toggleLanguage() {
+        String nextLanguage = LANGUAGE_ENGLISH.equals(getCurrentLanguage())
+            ? LANGUAGE_RUSSIAN
+            : LANGUAGE_ENGLISH;
+        setLanguage(nextLanguage);
+    }
+
+    public static Context initializeLanguageEarly(Context baseContext) {
+        return new LocaleManager(baseContext).initializeLanguage();
     }
 }

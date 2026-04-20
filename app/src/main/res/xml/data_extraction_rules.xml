@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <cloud-backup>
+
+        <include domain="database" path="cascade_database" />
+
+        <include domain="sharedpref" path="cascade_preferences.xml" />
+    </cloud-backup>
+    
+    <device-transfer>
+
+        <include domain="database" path="cascade_database" />
+        <include domain="sharedpref" path="cascade_preferences.xml" />
+    </device-transfer>
+</data-extraction-rules>
+
+

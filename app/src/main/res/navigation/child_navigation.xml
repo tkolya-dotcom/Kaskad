@@ -1,0 +1,143 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/child_navigation"
+    app:startDestination="@id/navigation_children_dashboard">
+
+    <fragment
+        android:id="@+id/navigation_children_dashboard"
+        android:name="com.cascade.dancestudio.ui.children.ChildrenDashboardFragment"
+        android:label="Children Dashboard"
+        tools:layout="@layout/fragment_children_dashboard" />
+
+    <fragment
+        android:id="@+id/navigation_games"
+        android:name="com.cascade.dancestudio.ui.children.GamesFragment"
+        android:label="Games"
+        tools:layout="@layout/fragment_games" />
+
+    <fragment
+        android:id="@+id/navigation_skills"
+        android:name="com.cascade.dancestudio.ui.children.SkillsTreeFragment"
+        android:label="Skills"
+        tools:layout="@layout/fragment_skills_tree" />
+
+    <fragment
+        android:id="@+id/navigation_child_schedule"
+        android:name="com.cascade.dancestudio.ui.calendar.CalendarFragment"
+        android:label="Schedule"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/navigation_child_chat"
+        android:name="com.cascade.dancestudio.ui.chat.ChatFragment"
+        android:label="Chat"
+        tools:layout="@layout/fragment_chat" />
+
+    <fragment
+        android:id="@+id/navigation_child_gallery"
+        android:name="com.cascade.dancestudio.ui.common.GalleryFragment"
+        android:label="Gallery"
+        tools:layout="@layout/fragment_gallery" />
+
+    <fragment
+        android:id="@+id/navigation_child_profile"
+        android:name="com.cascade.dancestudio.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/navigation_child_settings"
+        android:name="com.cascade.dancestudio.ui.settings.SettingsMainFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+    <fragment
+        android:id="@+id/navigation_my_skills"
+        android:name="com.cascade.dancestudio.ui.children.MySkillsFragment"
+        android:label="Мои навыки"
+        tools:layout="@layout/fragment_my_skills" />
+
+    <!-- Navigation Actions -->
+    <action
+        android:id="@+id/action_children_dashboard_to_games"
+        app:destination="@id/navigation_games" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_skills"
+        app:destination="@id/navigation_skills" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_schedule"
+        app:destination="@id/navigation_child_schedule" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_chat"
+        app:destination="@id/navigation_child_chat" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_gallery"
+        app:destination="@id/navigation_child_gallery" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_profile"
+        app:destination="@id/navigation_child_profile" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_settings"
+        app:destination="@id/navigation_child_settings" />
+
+    <action
+        android:id="@+id/action_children_dashboard_to_my_skills"
+        app:destination="@id/navigation_my_skills" />
+
+    <action
+        android:id="@+id/action_games_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_skills_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_schedule_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_chat_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_profile_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_my_skills_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_gallery_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+    <action
+        android:id="@+id/action_settings_to_children_dashboard"
+        app:destination="@id/navigation_children_dashboard"
+        app:popUpTo="@id/navigation_children_dashboard"
+        app:popUpToInclusive="false" />
+
+</navigation>

@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Disabled state -->
+    <item android:state_enabled="false">
+        <layer-list>
+            <!-- Shadow layer -->
+            <item android:bottom="2dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <solid android:color="#10000000" />
+                </shape>
+            </item>
+            <!-- Main glass layer -->
+            <item android:top="2dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#2D8B00FF"
+                        android:endColor="#2D4B0082"
+                        android:type="linear" />
+                    <stroke android:width="1dp" android:color="#40FFFFFF" />
+                </shape>
+            </item>
+            <!-- Dimmed shine -->
+            <item android:top="2dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#20FFFFFF"
+                        android:endColor="#00FFFFFF"
+                        android:type="linear" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Pressed state -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- Shadow layer -->
+            <item android:bottom="6dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <solid android:color="#30000000" />
+                </shape>
+            </item>
+            <!-- Main glass layer -->
+            <item android:top="6dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#4D8B00FF"
+                        android:endColor="#4D4B0082"
+                        android:type="linear" />
+                    <stroke android:width="1.5dp" android:color="#A0FFFFFF" />
+                </shape>
+            </item>
+            <!-- Bright shine -->
+            <item android:top="6dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#60FFFFFF"
+                        android:endColor="#10FFFFFF"
+                        android:type="linear" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Normal state -->
+    <item>
+        <layer-list>
+            <!-- Shadow layer -->
+            <item android:bottom="4dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <solid android:color="#20000000" />
+                </shape>
+            </item>
+            <!-- Main glass layer -->
+            <item android:top="4dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#4D8B00FF"
+                        android:endColor="#4D4B0082"
+                        android:type="linear" />
+                    <stroke android:width="1dp" android:color="#80FFFFFF" />
+                </shape>
+            </item>
+            <!-- Shine gradient -->
+            <item android:top="4dp">
+                <shape android:shape="rectangle">
+                    <corners android:radius="16dp" />
+                    <gradient
+                        android:angle="90"
+                        android:startColor="#40FFFFFF"
+                        android:endColor="#00FFFFFF"
+                        android:type="linear" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- My Skills Fragment -->
+    <string name="my_skills_title">Мои навыки</string>
+    <string name="my_skills_subtitle">Отслеживайте свой прогресс в танцах</string>
+    <string name="status_dancer">Танцор</string>
+    <string name="level_calculation_hint">Уровень рассчитывается на основе ваших навыков и достижений</string>
+    <string name="skills_label">Навыки</string>
+    <string name="achievements_label">Достижения</string>
+    <string name="ranking_label">Рейтинг</string>
+    <string name="tab_skills">Навыки</string>
+    <string name="tab_achievements">Достижения</string>
+    <string name="tab_statistics">Статистика</string>
+    <string name="classes_attended">Посещено занятий</string>
+    <string name="training_hours">Часов тренировок</string>
+    <string name="total_received">Всего получено</string>
+    <string name="rare_label">Редкие</string>
+    <string name="epic_label">Эпические</string>
+</resources>

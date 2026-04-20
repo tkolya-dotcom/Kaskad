@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="change_password">Change password</string>
+    <string name="notification_sound">Notification sound</string>
+    <string name="permission_camera_message">Allow camera access for photos</string>
+    <string name="permission_camera_title">Camera access</string>
+    <string name="permission_notification_message">Allow notifications for important updates</string>
+    <string name="permission_notification_title">Notifications</string>
+    <string name="permission_storage_message">Allow storage access to save files</string>
+    <string name="permission_storage_title">Storage access</string>
+    <string name="privacy_settings_description">Privacy and data settings</string>
+    <string name="search">Search</string>
+    <string name="rhythm_game">Rhythm game</string>
+    <string name="send">Send</string>
+    <string name="streak_badge">Streak badge</string>
+    <string name="studio_location">Studio location</string>
+</resources>
